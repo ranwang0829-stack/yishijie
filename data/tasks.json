@@ -539,7 +539,7 @@
     "place": "星尘咖啡馆",
     "npc": "咖啡师小王",
     "expires_at": "2026-11-30T05:47:40.024748",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-11-30T00:53:43.313427",
     "completed_at": null
   },
@@ -556,7 +556,7 @@
     "place": "星尘咖啡馆",
     "npc": "常客老张",
     "expires_at": "2026-11-30T04:34:21.512581",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-11-30T00:53:43.313596",
     "completed_at": null
   },
@@ -573,7 +573,7 @@
     "place": "翠绿公园",
     "npc": "遛狗少年阿杰",
     "expires_at": "2026-11-30T05:41:08.620513",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-11-30T00:53:43.313748",
     "completed_at": null
   }

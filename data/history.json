@@ -634,6 +634,7 @@
   "npc_spotlight": {
     "used": [
       1,
+      2,
       5
     ],
     "total": 6
