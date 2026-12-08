@@ -692,7 +692,7 @@
     "place": "公司办公室",
     "npc": "同事小美",
     "expires_at": "2026-12-07T12:06:41.428127",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-07T09:18:29.516728",
     "completed_at": null
   },
@@ -709,7 +709,7 @@
     "place": "阳光便利店",
     "npc": "店主老孙",
     "expires_at": "2026-12-07T13:14:09.772793",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-07T09:18:29.516922",
     "completed_at": null
   },
@@ -726,7 +726,7 @@
     "place": "公司办公室",
     "npc": "同事小美",
     "expires_at": "2026-12-07T13:47:17.567614",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-07T09:18:29.517097",
     "completed_at": null
   }
