@@ -794,7 +794,7 @@
     "place": "翠绿公园",
     "npc": "遛狗少年阿杰",
     "expires_at": "2026-12-14T09:41:14.992195",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-14T04:24:47.060522",
     "completed_at": null
   },
@@ -811,7 +811,7 @@
     "place": "星尘咖啡馆",
     "npc": "咖啡师小王",
     "expires_at": "2026-12-14T06:54:43.682452",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-14T04:24:47.060793",
     "completed_at": null
   },
@@ -828,7 +828,7 @@
     "place": "翠绿公园",
     "npc": "遛狗少年阿杰",
     "expires_at": "2026-12-14T07:31:30.544324",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-14T04:24:47.061111",
     "completed_at": null
   }
