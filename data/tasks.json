@@ -845,7 +845,7 @@
     "place": "星尘咖啡馆",
     "npc": "咖啡师小王",
     "expires_at": "2026-12-18T06:54:39.923346",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-18T01:16:31.963464",
     "completed_at": null
   },
@@ -879,7 +879,7 @@
     "place": "阳光便利店",
     "npc": "店主老孙",
     "expires_at": "2026-12-18T07:03:56.810714",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-18T01:16:31.964011",
     "completed_at": null
   }
