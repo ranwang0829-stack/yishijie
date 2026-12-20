@@ -998,7 +998,7 @@
     "place": "翠绿公园",
     "npc": "遛狗少年阿杰",
     "expires_at": "2026-12-20T10:14:22.471011",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-20T07:39:33.337580",
     "completed_at": null
   },
@@ -1015,7 +1015,7 @@
     "place": "阳光便利店",
     "npc": "店主老孙",
     "expires_at": "2026-12-20T11:50:56.133773",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-20T07:39:33.337863",
     "completed_at": null
   },
@@ -1032,7 +1032,7 @@
     "place": "阳光便利店",
     "npc": "店主老孙",
     "expires_at": "2026-12-20T13:20:57.254825",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-20T07:39:33.338114",
     "completed_at": null
   }
