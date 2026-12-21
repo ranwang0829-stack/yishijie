@@ -1049,7 +1049,7 @@
     "place": "阳光便利店",
     "npc": "店主老孙",
     "expires_at": "2026-12-20T22:32:52.715324",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-20T17:57:17.121080",
     "completed_at": null
   },
@@ -1066,7 +1066,7 @@
     "place": "公司办公室",
     "npc": "同事小美",
     "expires_at": "2026-12-20T20:30:25.952723",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-20T17:57:17.121379",
     "completed_at": null
   },
@@ -1083,7 +1083,7 @@
     "place": "星尘咖啡馆",
     "npc": "常客老张",
     "expires_at": "2026-12-20T23:40:03.928032",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-20T17:57:17.121678",
     "completed_at": null
   }
