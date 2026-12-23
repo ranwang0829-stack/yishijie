@@ -1253,7 +1253,7 @@
     "place": "阳光便利店",
     "npc": "店主老孙",
     "expires_at": "2026-12-23T07:18:55.459124",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-23T02:42:11.926397",
     "completed_at": null
   },
@@ -1270,7 +1270,7 @@
     "place": "翠绿公园",
     "npc": "遛狗少年阿杰",
     "expires_at": "2026-12-23T08:22:00.789275",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-23T02:42:11.926731",
     "completed_at": null
   },
@@ -1287,7 +1287,7 @@
     "place": "星尘咖啡馆",
     "npc": "常客老张",
     "expires_at": "2026-12-23T05:32:20.779733",
-    "status": "active",
+    "status": "expired",
     "created_at": "2026-12-23T02:42:11.927029",
     "completed_at": null
   }
