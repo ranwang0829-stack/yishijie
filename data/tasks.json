@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "id": "9d665402",
+    "type": "smile",
+    "name": "试炼 秘境 「星尘咖啡馆」 (心头一暖)",
+    "description": "在「星尘咖啡馆」对遇到的一个人微笑",
+    "condition": "对一个人微笑（对方看到即可，无需互动）",
+    "exp": 10,
+    "gold": 5,
+    "estimated_minutes": 2,
+    "walk_distance_m": 300,
+    "place": "星尘咖啡馆",
+    "npc": "常客老张",
+    "expires_at": "2026-12-28T05:31:47.991823",
+    "status": "active",
+    "created_at": "2026-12-28T02:35:31.819208",
+    "completed_at": null
+  },
+  {
+    "id": "e99cd6fc",
+    "type": "observe",
+    "name": "王命 隐れ里 「公司办公室」 (干劲满满)",
+    "description": "在「公司办公室」附近，静下心来观察：身边的声音",
+    "condition": "记录一个你观察到的细节（文字或照片）",
+    "exp": 15,
+    "gold": 5,
+    "estimated_minutes": 10,
+    "walk_distance_m": 0,
+    "place": "公司办公室",
+    "npc": "同事小美",
+    "expires_at": "2026-12-28T06:45:18.776171",
+    "status": "active",
+    "created_at": "2026-12-28T02:35:31.819422",
+    "completed_at": null
+  },
+  {
+    "id": "b65e6088",
+    "type": "smile",
+    "name": "讨伐 秘境 「阳光便利店」 (心头一暖)",
+    "description": "在「阳光便利店」对遇到的一个人微笑",
+    "condition": "对一个人微笑（对方看到即可，无需互动）",
+    "exp": 10,
+    "gold": 5,
+    "estimated_minutes": 2,
+    "walk_distance_m": 150,
+    "place": "阳光便利店",
+    "npc": "店主老孙",
+    "expires_at": "2026-12-28T06:12:57.557545",
+    "status": "active",
+    "created_at": "2026-12-28T02:35:31.819605",
+    "completed_at": null
+  }
+]
